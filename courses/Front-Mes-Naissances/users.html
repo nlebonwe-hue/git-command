@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Liste des utilisateurs</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+  </head>
+  <body onload="fetchUsers()">
+    <div class="container my-4">
+      <h2 class="d-flex justify-content-between">
+        <span>Liste des utilisteurs</span>
+        <span class="btn-group" role="group">
+          <button
+            type="button"
+            class="btn btn-outline-primary"
+            onclick="displayTable()"
+          >
+            Tableau
+          </button>
+          <button
+            type="button"
+            class="btn btn-outline-primary"
+            onclick="displayGrid()"
+          >
+            Grille
+          </button>
+        </span>
+      </h2>
+      <div class="container d-flex justify-content-between">
+        <input
+          type="text"
+          class="form-control"
+          id="search"
+          placeholder="Rechercher un utilisateurs"
+          onkeyup="search()"
+          on
+        />
+
+        <select id="sortSelect" class="form-select form-select-lg">
+          <option value="id">Trier par ID</option>
+          <option value="nom" selected>Trier par Nom</option>
+          <option value="adresse">Trier par Adresse</option>
+          <option value="telephone">Trier par Téléphone</option>
+        </select>
+      </div>
+      <table class="table table-striped d-none" id="users-table">
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Nom</th>
+            <th>Téléphone</th>
+            <th>Email</th>
+          </tr>
+        </thead>
+        <tbody id="users-body"></tbody>
+      </table>
+      <section
+        id="users-grid"
+        class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4 d-none"
+      ></section>
+    </div>
+
+    <script type="text/javascript" src="script/users.js"></script>
+  </body>
+</html>
