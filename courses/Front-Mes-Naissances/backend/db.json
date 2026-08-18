@@ -1,24 +1,334 @@
 {
-  "naissances": [
+  "declarations": [
     {
-      "id": 1,
-      "date": "2024-01-15",
-      "poids": 3.2,
-      "taille": 48,
-      "sexe": "Féminin",
-      "prenom": "Emma",
-      "nom": "Dupont",
-      "observations": "Accouchement sans complications"
+      "id": "6a75fa9ca92831024ac4a107",
+      "status": "REJETEE",
+      "firstParent": {
+        "id": "6a75fa9c7c0cb024fcfdda66",
+        "gender": "female",
+        "firstName": "Young",
+        "lastName": "Allison",
+        "email": "youngallison@plasto.com",
+        "phone": "+1 (835) 567-2770"
+      },
+      "secondParent": {
+        "id": "6a75fa9cce623707b31133d3",
+        "gender": "male",
+        "firstName": "Cook",
+        "lastName": "Whitaker",
+        "email": "cookwhitaker@plasto.com",
+        "phone": "+1 (984) 432-3978"
+      },
+      "child": {
+        "id": "6a75fa9cc0df543d32e17788",
+        "gender": "male",
+        "firstName": "Edna",
+        "lastName": "Little",
+        "birthDate": "2017-02-18T09:06:54 -01:00"
+      },
+      "company": {
+        "name": "COMSTAR",
+        "address": "629 Wolcott Street, Alamo, Wyoming, 2956"
+      },
+      "about": "eiusmod exercitation minim est dolor",
+      "registered": "2019-05-30T10:44:34 -02:00"
     },
     {
-      "id": 2,
-      "date": "2024-03-22",
-      "poids": 3.8,
-      "taille": 50,
-      "sexe": "Masculin",
-      "prenom": "Lucas",
-      "nom": "Martin",
-      "observations": "Prématuré de 3 semaines, sous surveillance"
+      "id": "6a75fa9c36ed1fc012f1aff1",
+      "status": "MODIFICATION",
+      "firstParent": {
+        "id": "6a75fa9cd6d7d42e06d2dfc6",
+        "gender": "female",
+        "firstName": "Marion",
+        "lastName": "Avery",
+        "email": "marionavery@comstar.com",
+        "phone": "+1 (814) 446-2679"
+      },
+      "secondParent": {
+        "id": "6a75fa9c42129638cabce23f",
+        "gender": "female",
+        "firstName": "Hancock",
+        "lastName": "Decker",
+        "email": "hancockdecker@comstar.com",
+        "phone": "+1 (973) 539-2079"
+      },
+      "child": {
+        "id": "6a75fa9c2454dc2621a9417d",
+        "gender": "male",
+        "firstName": "Chrystal",
+        "lastName": "Roman",
+        "birthDate": "2023-07-16T09:48:21 -02:00"
+      },
+      "company": {
+        "name": "GROK",
+        "address": "759 Box Street, Belmont, Vermont, 3642"
+      },
+      "about": "id commodo deserunt Lorem nulla",
+      "registered": "2019-08-27T03:59:33 -02:00"
+    },
+    {
+      "id": "6a75fa9c3269458c98732c80",
+      "status": "VALIDE",
+      "firstParent": {
+        "id": "6a75fa9c7ddff42668c7fefc",
+        "gender": "female",
+        "firstName": "Sadie",
+        "lastName": "Parrish",
+        "email": "sadieparrish@grok.com",
+        "phone": "+1 (981) 495-2112"
+      },
+      "secondParent": {
+        "id": "6a75fa9cdbf345070cf0aa58",
+        "gender": "female",
+        "firstName": "Yates",
+        "lastName": "Rodriguez",
+        "email": "yatesrodriguez@grok.com",
+        "phone": "+1 (841) 435-3298"
+      },
+      "child": {
+        "id": "6a75fa9c4e7aa2274095ca40",
+        "gender": "male",
+        "firstName": "Gale",
+        "lastName": "Cotton",
+        "birthDate": "2018-07-30T11:19:53 -02:00"
+      },
+      "company": {
+        "name": "GYNK",
+        "address": "677 Turnbull Avenue, Winchester, Virginia, 9707"
+      },
+      "about": "occaecat consectetur sunt ipsum laboris",
+      "registered": "2017-02-13T03:17:41 -01:00"
+    },
+    {
+      "id": "6a75fa9cbf71bdcffd377c0b",
+      "status": "VALIDE",
+      "firstParent": {
+        "id": "6a75fa9c8a77bdce50c5be2c",
+        "gender": "female",
+        "firstName": "Odessa",
+        "lastName": "Combs",
+        "email": "odessacombs@gynk.com",
+        "phone": "+1 (870) 429-2973"
+      },
+      "secondParent": {
+        "id": "6a75fa9c254c229cf45daf83",
+        "gender": "female",
+        "firstName": "Duncan",
+        "lastName": "Emerson",
+        "email": "duncanemerson@gynk.com",
+        "phone": "+1 (925) 422-2383"
+      },
+      "child": {
+        "id": "6a75fa9ca3c2424010cad130",
+        "gender": "male",
+        "firstName": "Austin",
+        "lastName": "Dickerson",
+        "birthDate": "2024-02-06T11:05:36 -01:00"
+      },
+      "company": {
+        "name": "NIMON",
+        "address": "236 Vista Place, Broadlands, New York, 5468"
+      },
+      "about": "pariatur ut laborum dolor incididunt",
+      "registered": "2014-10-20T05:06:14 -02:00"
+    },
+    {
+      "id": "6a75fa9c6172ed3234bd5b97",
+      "status": "MODIFICATION",
+      "firstParent": {
+        "id": "6a75fa9cff23414d9817cf81",
+        "gender": "male",
+        "firstName": "Alisa",
+        "lastName": "Valenzuela",
+        "email": "alisavalenzuela@nimon.com",
+        "phone": "+1 (872) 428-3667"
+      },
+      "secondParent": {
+        "id": "6a75fa9ca30f86f46b54a46a",
+        "gender": "female",
+        "firstName": "Hinton",
+        "lastName": "White",
+        "email": "hintonwhite@nimon.com",
+        "phone": "+1 (954) 590-2498"
+      },
+      "child": {
+        "id": "6a75fa9cfa94c0f1af1ee788",
+        "gender": "male",
+        "firstName": "Sanders",
+        "lastName": "Forbes",
+        "birthDate": "2023-10-06T09:44:52 -02:00"
+      },
+      "company": {
+        "name": "FOSSIEL",
+        "address": "359 Surf Avenue, Soham, Federated States Of Micronesia, 8751"
+      },
+      "about": "eiusmod nisi Lorem nulla dolor",
+      "registered": "2015-02-21T04:43:52 -01:00"
+    },
+    {
+      "id": "6a75fa9cd7596954ebad0215",
+      "status": "REJETEE",
+      "firstParent": {
+        "id": "6a75fa9ca350454818c00863",
+        "gender": "male",
+        "firstName": "Mcgee",
+        "lastName": "Wise",
+        "email": "mcgeewise@fossiel.com",
+        "phone": "+1 (888) 504-2633"
+      },
+      "secondParent": {
+        "id": "6a75fa9c1fe6da55cd910f89",
+        "gender": "male",
+        "firstName": "Garrison",
+        "lastName": "Delacruz",
+        "email": "garrisondelacruz@fossiel.com",
+        "phone": "+1 (840) 500-3857"
+      },
+      "child": {
+        "id": "6a75fa9c433223a8cb9a98cb",
+        "gender": "male",
+        "firstName": "Margie",
+        "lastName": "Hart",
+        "birthDate": "2022-07-28T03:34:14 -02:00"
+      },
+      "company": {
+        "name": "DIGIAL",
+        "address": "614 Degraw Street, Levant, Connecticut, 3673"
+      },
+      "about": "sit nulla laborum cupidatat velit",
+      "registered": "2024-08-03T10:46:47 -02:00"
+    },
+    {
+      "id": "6a75fa9c226a10fb8b9d6a3d",
+      "status": "REJETEE",
+      "firstParent": {
+        "id": "6a75fa9c7c99edc67854f101",
+        "gender": "female",
+        "firstName": "Parker",
+        "lastName": "Hoover",
+        "email": "parkerhoover@digial.com",
+        "phone": "+1 (847) 568-3306"
+      },
+      "secondParent": {
+        "id": "6a75fa9c203c5bfa6ceba904",
+        "gender": "male",
+        "firstName": "Roxanne",
+        "lastName": "Boyer",
+        "email": "roxanneboyer@digial.com",
+        "phone": "+1 (808) 501-2792"
+      },
+      "child": {
+        "id": "6a75fa9c786d4d12245313a3",
+        "gender": "female",
+        "firstName": "Melisa",
+        "lastName": "Velasquez",
+        "birthDate": "2019-06-29T07:17:10 -02:00"
+      },
+      "company": {
+        "name": "ZORROMOP",
+        "address": "876 Highland Boulevard, Dunnavant, Tennessee, 9035"
+      },
+      "about": "duis Lorem nulla voluptate qui",
+      "registered": "2023-06-17T01:22:12 -02:00"
+    },
+    {
+      "id": "6a75fa9c95d1d9f48b09d2bd",
+      "status": "REJETEE",
+      "firstParent": {
+        "id": "6a75fa9c08224d6ca8840a10",
+        "gender": "female",
+        "firstName": "Erna",
+        "lastName": "Pratt",
+        "email": "ernapratt@zorromop.com",
+        "phone": "+1 (837) 529-2354"
+      },
+      "secondParent": {
+        "id": "6a75fa9c35e36b08b753997b",
+        "gender": "female",
+        "firstName": "Mccoy",
+        "lastName": "Garrett",
+        "email": "mccoygarrett@zorromop.com",
+        "phone": "+1 (847) 498-3070"
+      },
+      "child": {
+        "id": "6a75fa9ce0d85f92ac6a3f49",
+        "gender": "male",
+        "firstName": "Juliette",
+        "lastName": "Castro",
+        "birthDate": "2021-03-18T03:17:41 -01:00"
+      },
+      "company": {
+        "name": "QUILITY",
+        "address": "856 Howard Place, Joppa, Guam, 5096"
+      },
+      "about": "anim ullamco officia cupidatat qui",
+      "registered": "2016-10-20T12:06:19 -02:00"
+    },
+    {
+      "id": "6a75fa9c25d95ff3721e1f62",
+      "status": "REJETEE",
+      "firstParent": {
+        "id": "6a75fa9c2c73833cfabbb1aa",
+        "gender": "female",
+        "firstName": "Carolina",
+        "lastName": "Yang",
+        "email": "carolinayang@quility.com",
+        "phone": "+1 (886) 540-2673"
+      },
+      "secondParent": {
+        "id": "6a75fa9c44ce4534e975885e",
+        "gender": "female",
+        "firstName": "Hess",
+        "lastName": "Bryant",
+        "email": "hessbryant@quility.com",
+        "phone": "+1 (989) 536-3503"
+      },
+      "child": {
+        "id": "6a75fa9cba212d8be2129723",
+        "gender": "male",
+        "firstName": "Christian",
+        "lastName": "Holloway",
+        "birthDate": "2022-07-29T12:17:38 -02:00"
+      },
+      "company": {
+        "name": "QUILTIGEN",
+        "address": "671 Borinquen Pl, Yukon, North Dakota, 5039"
+      },
+      "about": "dolor labore eiusmod Lorem labore",
+      "registered": "2018-10-28T02:26:02 -01:00"
+    },
+    {
+      "id": "6a75fa9cb2615c00d92efa22",
+      "status": "REJETEE",
+      "firstParent": {
+        "id": "6a75fa9c1321e28b2bbc60e6",
+        "gender": "female",
+        "firstName": "Harding",
+        "lastName": "Ramsey",
+        "email": "hardingramsey@quiltigen.com",
+        "phone": "+1 (846) 467-3100"
+      },
+      "secondParent": {
+        "id": "6a75fa9c10d98d44ed71ebe8",
+        "gender": "male",
+        "firstName": "Gardner",
+        "lastName": "Norton",
+        "email": "gardnernorton@quiltigen.com",
+        "phone": "+1 (930) 532-2650"
+      },
+      "child": {
+        "id": "6a75fa9c81fb956a16aa454d",
+        "gender": "male",
+        "firstName": "Espinoza",
+        "lastName": "Mcfadden",
+        "birthDate": "2026-01-10T09:25:43 -01:00"
+      },
+      "company": {
+        "name": "NIQUENT",
+        "address": "264 Aster Court, Nile, Texas, 4912"
+      },
+      "about": "reprehenderit qui in esse Lorem",
+      "registered": "2015-10-25T08:46:21 -01:00"
     }
   ]
 }

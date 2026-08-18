@@ -1,0 +1,7 @@
+.article {
+  margin-bottom: 24px;
+
+  &:hover {
+    border-color: var(--accent-border);
+  }
+}

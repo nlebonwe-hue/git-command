@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+.message {
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background-color: #f9f9f9;
+    margin: 10px 0;
+    padding: 10px;
+
+  @apply bg-gray-100 p-4 rounded-lg shadow-md;
+}
+.user{
+   border: 1px solid #ccc;
+    border-radius: 4px;
+    background-color: #f9f9f9;
+    margin: 10px 0;
+    padding: 10px;
+}
+.grid{
+  display: grid;
+  gap: 10px;
+  grid-template-columns: repeat(2, 1fr);
+}
