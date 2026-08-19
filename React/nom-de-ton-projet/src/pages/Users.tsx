@@ -5,7 +5,7 @@ type User = {
   age: number;
   surname: string;
   firstName: string;
-  email: string;
+  email?: string;
   phone: string;
   address: string;
   about: string;
@@ -13,10 +13,10 @@ type User = {
 };
 type Props = { users: User[] };
 
-function Users(props: Props) {
-  //Destructurer Les props
-  //const users = props.users;
-  const { users } = props;
+//Destructurer Les props
+//const users = props.users;
+//const { users } = props;
+function Users({ users }: Props) {
   return (
     <section className="grid md:grid-cols-3 gap-4 ">
       {users.map(
@@ -24,7 +24,7 @@ function Users(props: Props) {
           firstName,
           surname,
           id,
-          email,
+          email = "Indisponible",
           phone,
           address,
           about,
