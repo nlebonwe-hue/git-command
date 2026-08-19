@@ -14,26 +14,39 @@ type User = {
 type Props = { users: User[] };
 
 function Users(props: Props) {
-  const users = props.users;
+  //Destructurer Les props
+  //const users = props.users;
+  const { users } = props;
   return (
-    <section className="grid">
-      {users.map((user: User) => (
-        <article className="user">
-          <h3>
-            {user.firstName} {user.surname}
-          </h3>
-          <p>{user.id}</p>
-          <p>{user.picture}</p>
-          <p>{user.gender}</p>
-          <p>{user.gender}</p>
-          <p>{user.phone}</p>
-          <p>{user.email}</p>
-          <p>{user.address}</p>
-          <p>{user.about}</p>
-          <p>{user.phone}</p>
-          <p>{user.birthDate}</p>
-        </article>
-      ))}
+    <section className="grid md:grid-cols-3 gap-4 ">
+      {users.map(
+        ({
+          firstName,
+          surname,
+          id,
+          email,
+          phone,
+          address,
+          about,
+          birthDate,
+          picture,
+          gender,
+        }: User) => (
+          <article className=" text-base bg-slate-400 border border-slate-800 p-1.5 rounded-lg ">
+            <h3 className="text-lg">
+              {firstName} {surname}
+            </h3>
+            <p>{id}</p>
+            <p>{picture}</p>
+            <p>{gender}</p>
+            <p>{email}</p>
+            <p>{address}</p>
+            <p>{about}</p>
+            <p>{phone}</p>
+            <p>{birthDate}</p>
+          </article>
+        ),
+      )}
     </section>
   );
 }

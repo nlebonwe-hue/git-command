@@ -6,7 +6,7 @@ const { USERS, MESSAGES } = data;
 
 function App() {
   return (
-    <section>
+    <section className="container mx-auto">
       <Users users={USERS} />
     </section>
   );
