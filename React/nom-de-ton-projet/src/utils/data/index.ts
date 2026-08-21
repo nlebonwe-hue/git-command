@@ -90,41 +90,60 @@ const USERS =[
   }
 ]
 
-const MESSAGES = [
+const MESSAGES = 
+ [
   {
     id: "6a84a2b05bb18063b9f7d2c1",
-    texte:
-      "proident consectetur elit Lorem tempor ipsum do ut aute consectetur proident consequat ea laboris ullamco labore consequat ut minim velit",
+    content: "Demande de modification de profil",
+    userId: "6a84b57499037f34a42c81e4",  // ← ID d'un utilisateur existant
+    date: "2024-01-15",
+    status: "pending",
   },
   {
     id: "6a84a2b0d3cace4ebdd09c13",
-    texte:
-      "ut commodo ullamco fugiat ullamco reprehenderit veniam laborum in fugiat veniam quis cupidatat esse ullamco pariatur ipsum adipisicing nisi voluptate",
+    content: "Demande de suppression de compte",
+    userId: "6a84b57458c7db4f82bf9ff6",
+    date: "2024-01-16",
+    status: "approved",
   },
   {
     id: "6a84a2b0a87624a4cb0568e6",
-    texte:
-      "nisi proident elit aute exercitation eiusmod commodo nulla cillum deserunt incididunt est excepteur esse in anim amet incididunt Lorem cillum",
+    content: "Demande de changement d'adresse email",
+    userId: "6a84b574d159f29802c79d58",
+    date: "2024-01-17",
+    status: "pending",
   },
   {
     id: "6a84a2b0d778f453bf4f9cd9",
-    texte:
-      "velit eu ullamco adipisicing ex adipisicing qui mollit excepteur incididunt exercitation reprehenderit non occaecat aliqua cillum voluptate ullamco ad nisi",
+    content: "Demande de réinitialisation de mot de passe",
+    userId: "6a84b5743c4953c2674b296d",
+    date: "2024-01-18",
+    status: "rejected",
   },
   {
     id: "6a84a2b02d65b6483d0c44a4",
-    texte:
-      "ex id fugiat nostrud ad exercitation ea aliqua occaecat tempor eu in excepteur ex id pariatur aliquip duis ipsum anim",
+    content: "Demande de mise à jour des informations personnelles",
+    userId: "6a84b574a7896e31eec53d77",
+    date: "2024-01-19",
+    status: "pending",
   },
   {
     id: "6a84a2b0619ffc4c8d88caec",
-    texte:
-      "ullamco laborum cupidatat ad irure labore velit veniam laboris dolore enim ut non Lorem laboris aute aute proident in cillum",
+    content: "Demande de changement de photo de profil",
+    userId: "6a84b5744288b883ccbc43e0",
+    date: "2024-01-20",
+    status: "approved",
   },
   {
     id: "6a84a2b082a3a8996f59b4a3",
-    texte:
-      "sunt est occaecat eu sunt consequat sunt adipisicing nostrud elit in cupidatat cupidatat aute irure velit est et aute nostrud",
+    content: "Demande de suppression de compte",
+    userId: "6a84b574e60e1bfa092bb4e3",
+    date: "2024-01-21",
+    status: "pending",
   },
 ];
 export default {USERS, MESSAGES};
+
+
+
+
